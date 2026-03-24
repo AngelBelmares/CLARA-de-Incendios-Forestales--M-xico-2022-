@@ -1,0 +1,1 @@
+Cluster 1 presenta mayor potencial de incendio (brightness=333.87, FRP=55.64, confidence=76.44). Cluster 2 representa un potencial moderado en comparacion.
